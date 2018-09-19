@@ -10,4 +10,6 @@ When you tell us *what you did*, it's very important to keep in mind that we can
 
 At the point where the problem occurs, tell us what you see on the screen (in detail) and why you think it's wrong.  In some cases, such as outright program crashes, "why it's wrong" will be obvious to everyone.  But in the absence of some truly obvious error like that, it's best to point out exactly what the program is doing and what's wrong about it.  Without the "why it's wrong" part, the developers will sometimes look at a report and say "it was supposed to do that", so you can save time on that kind of back-and-forth if you just tell us up front what you expected instead.
 
+If the problem is somehow related to external factors - configuration files, folder locations, interactions with other programs - we'll also need the details about those external factors.  For a config file issue, you might want to upload a copy of the file with the report, or include the relevant excerpt.
+
 The reason we need all of this information is that tracking down a bug basically requires that we can reproduce the bug on the developer machine.  We have to be able to repeat the steps you performed and observe the errant behavior you observed.  If we can't do that, it can be a matter of impossible guesswork to figure out what went wrong.
