@@ -14,4 +14,4 @@ If the problem is somehow related to external factors - configuration files, fol
 
 The bottom line is that the developers can't fix a bug, or really even investigate a bug, without being able to *reproduce it on a developer machine*.  That's the key to getting something fixed: if we can reproduce the bug and see it in action, we can fix it.  We need all of that specific information about exactly what you did, and under what conditions, so that we can get the bug to manifest for us by performing the same actions under the same conditions.
 
-The reason we need all of this information is that tracking down a bug basically requires that we can reproduce the bug on the developer machine.  We have to be able to repeat the steps you performed and observe the errant behavior you observed.  If we can't do that, it can be a matter of impossible guesswork to figure out what went wrong.
+
