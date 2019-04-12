@@ -15,3 +15,5 @@ If the problem is somehow related to external factors - configuration files, fol
 The bottom line is that the developers can't fix a bug, or really even investigate a bug, without being able to *reproduce it on a developer machine*.  That's the key to getting something fixed: if we can reproduce the bug and see it in action, we can fix it.  We need all of that specific information about exactly what you did, and under what conditions, so that we can get the bug to manifest for us by performing the same actions under the same conditions.
 
 This advice isn't at all specific to this project, by the way.  The same principles apply to pretty much any software bug reporting.
+
+**If you're a C++ programmer:**  the best possible kind of bug report is one that contains the solution in the form of the C++ code changes needed to fix it.  If you have the technical ability to investigate any bugs you find on your own, this would be an excellent way to contribute to the project, and I'd greatly appreciate the help.  "Many hands make light work."  You can submit any proposed fixes here on GitHub as pull requests.
