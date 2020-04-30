@@ -18,4 +18,4 @@ The essence of a good report consists of **all** of the following:
 
 This advice isn't at all specific to this project, by the way.  The same principles apply to pretty much any software bug reporting.
 
-**If you're a C++ programmer:**  the best possible kind of bug report is one that contains the solution in the form of the C++ code changes needed to fix it.  If you have the technical ability to investigate any bugs you find on your own, this would be an excellent way to contribute to the project, and I'd greatly appreciate the help.  "Many hands make light work."  You can submit any proposed fixes here on GitHub as pull requests.
+**If you're a C++ programmer:**  the best possible kind of bug report is one that contains the solution in the form of the C++ code changes needed to fix it.  If you have the technical ability to investigate any bugs you find on your own, this would be an excellent way to contribute to the project, and I'd greatly appreciate the help.  "Many hands make light work."  You can submit any proposed fixes here on GitHub as a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
